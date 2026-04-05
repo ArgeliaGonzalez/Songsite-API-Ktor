@@ -8,6 +8,7 @@ import org.example.core.plugins.configureSecurity
 import org.example.core.plugins.configureSerialization
 import org.example.users.infra.initUserModule
 import org.example.catalog.infra.initCatalogModule
+import org.example.songs.infra.initSongsModule
 
 fun main() {
     embeddedServer(Netty, port = 8080, host = "0.0.0.0", module = Application::module)
@@ -21,4 +22,5 @@ fun Application.module() {
 
     initUserModule()
     initCatalogModule()
+    initSongsModule()
 }
